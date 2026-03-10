@@ -1,0 +1,22 @@
+Projekt napisany przez Marcina Przedwojewskiego.
+Napisany na zaliczenie przedmiotu Paradygmaty Programowania Obiektowego semestr letni 2024/2025.
+
+Projekt to prototyp gry wyścigowej. Do nawigowania poprzez menu użuwana jest myszka.
+Celem gry jest przejedrzanie przez punkty zaznaczone na zielono.
+Podczas rozgrywki sterowanie odbywa się za pomocą strzałek. Można też zatrzymać grę i otworzyć menu klawiszewm escape;
+Projekt napisany jest w języku c++ z użyciem biblioteki allegro5 do generowania grafiki.
+
+Projekt zawiera też program do testowania zachowania wektorów zdefiniowanych w plikach v2d.h i v2d.cpp.
+Program ten pozwala wybrać 2 wektory: zielony i czerwony. następnie sprawdzane jest czy one kolidują, i jeśli tak to punkt och przecięcia zaznaczony jest na niebiesko. rysowany jest też wektor jasnoniebieski powstały z odbicia wektora czerwonego od zielonego. zaznaczone jest również punkt wspólny prostej zaznaczonej na zielono oraz prostej na której leży wektor czerwony. 
+Dodatkowo rysowany jest obrócony wektor zielony tak aby był prostopadły do osi y. 
+
+
+
+
+KOMPILACJA
+Projekt jest napisany na system linux. Kompilacja używa kompilatora gcc oraz bibliotek standardowych i biblioteki allegro5.
+kompilator oraz biblioteki standardowe można zainstalować w systemie ubuntu pakietem "build-essential"
+biblioteke allergo5 jest w pakiecie "liballegro5-dev"; 
+komenda do kompilacji zawarta jest w pliku build.sh, więc aby go skompilować można użyć komendy ./build sh.
+gra kompiluje się do pliku main
+program do testowania wektorów ma takie same wymagania. aby go skompilować należy przejść do folderu objects, komenda kompilacji znajduje się w tym folderze w pliku build_test.sh, oraz kompiluje się do pliku test
